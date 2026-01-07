@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Brand -->
+    <color name="primary">#E64A19</color>
+    <color name="primaryDark">#BF360C</color>
+    <color name="secondary">#FFAB91</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#FFF3E0</color>
+    <color name="cardBg">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#616161</color>
+
+    <!-- Status -->
+    <color name="success">#2E7D32</color>
+    <color name="warning">#F9A825</color>
+    <color name="danger">#C62828</color>
+</resources>

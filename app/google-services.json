@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "162028727900",
+    "project_id": "flexup-767e6",
+    "storage_bucket": "flexup-767e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162028727900:android:a2764143a9a39573644099",
+        "android_client_info": {
+          "package_name": "com.example.flexup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCytzV41hFm2R-KzYzUyIZ91ZtliSOniUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
